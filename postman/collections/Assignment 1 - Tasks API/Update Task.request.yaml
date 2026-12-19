@@ -1,0 +1,11 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/tasks/42224dbf-2296-469e-97c0-38cca9741270
+method: PATCH
+body:
+  type: json
+  content: |-
+    {
+      "status": "done"
+    }
+order: 22000

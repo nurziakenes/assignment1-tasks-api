@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://localhost:3000/api/tasks
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '{"title": }'
+order: 6000

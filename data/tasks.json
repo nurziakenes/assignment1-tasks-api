@@ -40,5 +40,14 @@
     "status": "todo",
     "createdAt": "2026-12-19T10:00:00.000Z",
     "updatedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "title": "Test task",
+    "description": "Created in Postman",
+    "status": "todo",
+    "dueDate": "2027-01-20",
+    "id": "5a5bd325-e728-4234-9618-2c21f4643648",
+    "createdAt": "2026-12-19T18:20:56.062Z",
+    "updatedAt": "2026-12-19T18:20:56.062Z"
   }
 ]

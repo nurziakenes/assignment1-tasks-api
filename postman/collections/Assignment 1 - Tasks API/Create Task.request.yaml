@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/tasks
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "title": "Test task",
+      "description": "Created in Postman",
+      "status": "todo",
+      "dueDate": "2027-01-20"
+    }
+order: 18000

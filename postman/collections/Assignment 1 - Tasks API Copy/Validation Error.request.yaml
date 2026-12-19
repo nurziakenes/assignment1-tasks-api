@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:3000/api/tasks
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "status": "wrong",
+      "description": 123
+    }
+order: 11000
