@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": "a1000000-0000-4000-8000-000000000001",
+    "title": "Learn Node.js",
+    "description": "Study Node.js basics",
+    "status": "in-progress",
+    "dueDate": "2027-01-10",
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "id": "a1000000-0000-4000-8000-000000000002",
+    "title": "Complete assignment",
+    "description": "Finish Tasks API",
+    "status": "todo",
+    "dueDate": "2027-01-15",
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "id": "a1000000-0000-4000-8000-000000000003",
+    "title": "Install VS Code",
+    "description": "Prepare development environment",
+    "status": "done",
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "id": "a1000000-0000-4000-8000-000000000004",
+    "title": "Learn HTTP",
+    "description": "Study HTTP methods",
+    "status": "in-progress",
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "id": "a1000000-0000-4000-8000-000000000005",
+    "title": "Prepare for defense",
+    "description": "Review assignment code",
+    "status": "todo",
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  }
+]
